@@ -92,4 +92,4 @@ AI:
 
 ## License
 
-MIT
+[CC BY-NC-ND 4.0](LICENSE) — 署名-非商业-禁止演绎
